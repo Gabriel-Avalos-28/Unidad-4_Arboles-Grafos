@@ -96,8 +96,8 @@ namespace Programa1_Arbol
             if (actual != null)
             {
                 InOrden(actual.Izquierdo);
-                InOrden(actual.Derecho);
                 Console.Write(actual.Dato + " ");
+                InOrden(actual.Derecho);
             }
         }
 

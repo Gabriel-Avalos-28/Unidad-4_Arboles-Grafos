@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Arbol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b1b517deb4e51731386f401eb75f769f4c04521")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+008d62b74f9d1cc9af7f2feb32e996dfc74c4383")]
 [assembly: System.Reflection.AssemblyProductAttribute("Arbol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Arbol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
