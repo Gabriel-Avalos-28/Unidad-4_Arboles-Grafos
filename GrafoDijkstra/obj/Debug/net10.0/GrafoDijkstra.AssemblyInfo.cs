@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GrafoDijkstra")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8712c1af940c62b3fa400bf567e924a454198bdd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b1b517deb4e51731386f401eb75f769f4c04521")]
 [assembly: System.Reflection.AssemblyProductAttribute("GrafoDijkstra")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GrafoDijkstra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

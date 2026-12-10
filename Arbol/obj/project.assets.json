@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\Arbol\\Arbol.csproj",
+      "projectUniqueName": "C:\\Users\\gabri\\source\\repos\\Gabriel-Avalos-28\\Unidad-4_Arboles-Grafos\\Arbol\\Arbol.csproj",
       "projectName": "Arbol",
-      "projectPath": "E:\\Arbol\\Arbol.csproj",
+      "projectPath": "C:\\Users\\gabri\\source\\repos\\Gabriel-Avalos-28\\Unidad-4_Arboles-Grafos\\Arbol\\Arbol.csproj",
       "packagesPath": "C:\\Users\\gabri\\.nuget\\packages\\",
-      "outputPath": "E:\\Arbol\\obj\\",
+      "outputPath": "C:\\Users\\gabri\\source\\repos\\Gabriel-Avalos-28\\Unidad-4_Arboles-Grafos\\Arbol\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\gabri\\AppData\\Roaming\\NuGet\\NuGet.Config",

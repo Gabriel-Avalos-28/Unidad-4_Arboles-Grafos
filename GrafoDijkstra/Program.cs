@@ -10,7 +10,7 @@ class Program
 
         do
         { 
-            Console.WriteLine("\n=== GRAFO Y DIJKSTRA ===");
+            Console.WriteLine("\n=== GRAFO Y DIJKSTRA por Yamil Castro y Gabriel Avalos ===");
             Console.WriteLine("1. Mostrar grafo");
             Console.WriteLine("2. Buscar camino mas corto");
             Console.WriteLine("3. Salir");

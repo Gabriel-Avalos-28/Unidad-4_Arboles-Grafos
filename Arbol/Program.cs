@@ -11,7 +11,7 @@ namespace Programa1_Arbol
 
             do
             {
-                Console.WriteLine("===ARBOL BINARIO===");
+                Console.WriteLine("===ARBOL BINARIO por Gabriel Avalos y Yamil Castro===");
                 Console.WriteLine("1. Insertar");
                 Console.WriteLine("2. Buscar");
                 Console.WriteLine("3. Eliminar");

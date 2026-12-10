@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\GrafoDijkstra\\GrafoDijkstra.csproj",
+      "projectUniqueName": "C:\\Users\\gabri\\source\\repos\\Gabriel-Avalos-28\\Unidad-4_Arboles-Grafos\\GrafoDijkstra\\GrafoDijkstra.csproj",
       "projectName": "GrafoDijkstra",
-      "projectPath": "E:\\GrafoDijkstra\\GrafoDijkstra.csproj",
+      "projectPath": "C:\\Users\\gabri\\source\\repos\\Gabriel-Avalos-28\\Unidad-4_Arboles-Grafos\\GrafoDijkstra\\GrafoDijkstra.csproj",
       "packagesPath": "C:\\Users\\gabri\\.nuget\\packages\\",
-      "outputPath": "E:\\GrafoDijkstra\\obj\\",
+      "outputPath": "C:\\Users\\gabri\\source\\repos\\Gabriel-Avalos-28\\Unidad-4_Arboles-Grafos\\GrafoDijkstra\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\gabri\\AppData\\Roaming\\NuGet\\NuGet.Config",
