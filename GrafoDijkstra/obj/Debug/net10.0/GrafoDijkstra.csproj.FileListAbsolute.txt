@@ -1,0 +1,15 @@
+E:\GrafoDijkstra\bin\Debug\net10.0\GrafoDijkstra.exe
+E:\GrafoDijkstra\bin\Debug\net10.0\GrafoDijkstra.deps.json
+E:\GrafoDijkstra\bin\Debug\net10.0\GrafoDijkstra.runtimeconfig.json
+E:\GrafoDijkstra\bin\Debug\net10.0\GrafoDijkstra.dll
+E:\GrafoDijkstra\bin\Debug\net10.0\GrafoDijkstra.pdb
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDijkstra.GeneratedMSBuildEditorConfig.editorconfig
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDijkstra.AssemblyInfoInputs.cache
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDijkstra.AssemblyInfo.cs
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDijkstra.csproj.CoreCompileInputs.cache
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDijkstra.dll
+E:\GrafoDijkstra\obj\Debug\net10.0\refint\GrafoDijkstra.dll
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDijkstra.pdb
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDijkstra.genruntimeconfig.cache
+E:\GrafoDijkstra\obj\Debug\net10.0\ref\GrafoDijkstra.dll
+E:\GrafoDijkstra\obj\Debug\net10.0\GrafoDij.4BB24482.Up2Date
